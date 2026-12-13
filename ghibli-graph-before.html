@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>吉卜力知識圖｜擴充前 Before</title>
+<style>
+:root{--bg:#10171a;--panel:#172125;--line:#2c3b40;--tx:#e6efe9;--mu:#8fa6a0;--p:#f2b96b;--w:#6bc4a6;--o:#8fb4f2}
+*{box-sizing:border-box}@media(max-width:900px){body{grid-template-columns:1fr;grid-template-rows:62vh 1fr}aside{border-left:0;border-top:1px solid var(--line)}}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.6 "Noto Sans TC","Microsoft JhengHei",sans-serif;display:grid;grid-template-columns:1fr 360px;height:100vh;overflow:hidden}
+#main{display:flex;flex-direction:column;min-width:0}
+header{padding:10px 16px;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+h1{font-size:17px;margin:0;font-weight:600}.tag{color:var(--mu);font-size:12px}
+input{background:var(--panel);border:1px solid var(--line);color:var(--tx);border-radius:6px;padding:5px 9px;width:170px}
+button{background:var(--panel);border:1px solid var(--line);color:var(--tx);border-radius:6px;padding:5px 10px;cursor:pointer}
+button:hover{border-color:var(--mu)}
+.lg span{margin-right:12px;font-size:12px}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+#g{flex:1;min-height:0;cursor:grab}svg{width:100%;height:100%;display:block}
+.node circle{stroke:#0b1012;stroke-width:2;cursor:pointer}.node text{fill:var(--tx);font-size:12px;pointer-events:none;paint-order:stroke;stroke:#10171a;stroke-width:3px}
+.edge{stroke:#44575d;stroke-width:1.6;cursor:pointer}.dim{opacity:.12}.hl.edge{stroke:#d7e5df;stroke-width:2.4}
+.sel circle{stroke:#fff;stroke-width:3}
+#tl{border-top:1px solid var(--line);padding:8px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--mu)}
+#tl button{font-size:12px;padding:3px 8px}
+aside{background:var(--panel);border-left:1px solid var(--line);overflow:auto;padding:16px}
+aside h2{margin:0 0 4px;font-size:18px}aside .meta{color:var(--mu);font-size:12px;margin-bottom:10px}
+aside a{color:var(--w);cursor:pointer;text-decoration:underline dotted}
+aside pre{white-space:pre-wrap;font:inherit;margin:0 0 10px}
+.ev{border-left:3px solid var(--p);padding:2px 10px;margin:8px 0;background:#1c2a2f}
+.stat{color:var(--mu);font-size:12px}
+</style></head><body>
+<div id="main">
+<header><h1>吉卜力知識圖 <span class="tag">｜擴充前 Before</span></h1>
+<input id="q" placeholder="搜尋名稱或別名"><button id="reset">恢復全圖</button><button id="exp">匯出筆記 MD</button>
+<span class="lg"><span><i style="background:var(--p)"></i>人物</span><span><i style="background:var(--w)"></i>作品</span><span><i style="background:var(--o)"></i>組織</span></span>
+<span class="stat" id="stat"></span></header>
+<div id="g"><svg id="svg"><g id="vp"><g id="el"></g><g id="nl"></g></g></svg></div>
+<div id="tl"></div></div>
+<aside id="side"><h2>點選節點或連線</h2><div class="meta">節點＝一篇筆記；邊＝筆記中的 [[雙向連結]]。靜態快照，不會自動同步 Vault。</div></aside>
+<script>
+const D={"label": "擴充前 Before", "date": "2026-12-13", "nodes": [{"id": "久石讓", "type": "人物", "aliases": ["久石让", "藤澤守", "Hisaishi Jo"], "year": "", "source": "素材/維基_久石让.md", "url": "https://zh.wikipedia.org/wiki/%E4%B9%85%E7%9F%B3%E8%AE%93", "path": "知識庫/人物/久石讓.md", "body": "# 久石讓\n## 摘要（來自素材）\n1950 年生的日本作曲家、編曲家、指揮家、鋼琴家，本名藤澤守，藝名取自偶像昆西·瓊斯。以電影配樂為主，合作導演包含宮崎駿、北野武、大林宣彥；2015 年前八度獲日本電影金像獎最佳音樂獎。\n## 關係\n- [[宮崎駿]]：為宮崎駿等導演的作品創作配樂。\n## 待查\n- 素材未明確列出他配樂的吉卜力作品名稱；不憑記憶補上。", "raw": "---\ntype: 人物\naliases: [久石让, 藤澤守, Hisaishi Jo]\nsource: 素材/維基_久石让.md\nurl: https://zh.wikipedia.org/wiki/%E4%B9%85%E7%9F%B3%E8%AE%93\nretrieved: 2026-12-13\n---\n# 久石讓\n## 摘要（來自素材）\n1950 年生的日本作曲家、編曲家、指揮家、鋼琴家，本名藤澤守，藝名取自偶像昆西·瓊斯。以電影配樂為主，合作導演包含宮崎駿、北野武、大林宣彥；2015 年前八度獲日本電影金像獎最佳音樂獎。\n## 關係\n- [[宮崎駿]]：為宮崎駿等導演的作品創作配樂。\n## 待查\n- 素材未明確列出他配樂的吉卜力作品名稱；不憑記憶補上。"}, {"id": "宮崎駿", "type": "人物", "aliases": ["宫崎骏", "Miyazaki Hayao"], "year": "", "source": "素材/維基_宫崎骏.md", "url": "https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E9%AA%8F", "path": "知識庫/人物/宮崎駿.md", "body": "# 宮崎駿\n## 摘要（來自素材）\n1941 年生的日本動畫師、動畫導演、編劇與漫畫家，學習院大學政治經濟學院畢業。執導過 11 部長篇動畫電影，多次宣布退休，2016 年復出。\n## 關係\n- [[吉卜力工作室]]：吉卜力的核心人物之一，現任董事。\n- [[高畑勳]]：與高畑勳一同創辦吉卜力；高畑的畫面與導演手法也啟發了他。\n- [[鈴木敏夫]]：吉卜力創辦成員之一，同為共同創辦人。\n- [[龍貓]]：執導並擔任此片導演。\n- [[神隱少女]]：擔任導演與劇本。\n- [[久石讓]]：久石讓以創作宮崎駿等導演的電影配樂為主。\n## 待查\n- 11 部長篇的完整清單（素材未列出）。", "raw": "---\ntype: 人物\naliases: [宫崎骏, Miyazaki Hayao]\nsource: 素材/維基_宫崎骏.md\nurl: https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E9%AA%8F\nretrieved: 2026-12-13\n---\n# 宮崎駿\n## 摘要（來自素材）\n1941 年生的日本動畫師、動畫導演、編劇與漫畫家，學習院大學政治經濟學院畢業。執導過 11 部長篇動畫電影，多次宣布退休，2016 年復出。\n## 關係\n- [[吉卜力工作室]]：吉卜力的核心人物之一，現任董事。\n- [[高畑勳]]：與高畑勳一同創辦吉卜力；高畑的畫面與導演手法也啟發了他。\n- [[鈴木敏夫]]：吉卜力創辦成員之一，同為共同創辦人。\n- [[龍貓]]：執導並擔任此片導演。\n- [[神隱少女]]：擔任導演與劇本。\n- [[久石讓]]：久石讓以創作宮崎駿等導演的電影配樂為主。\n## 待查\n- 11 部長篇的完整清單（素材未列出）。"}, {"id": "鈴木敏夫", "type": "人物", "aliases": [], "year": "", "source": "素材/維基_鈴木敏夫.md", "url": "https://zh.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%95%8F%E5%A4%AB", "path": "知識庫/人物/鈴木敏夫.md", "body": "# 鈴木敏夫\n## 摘要（來自素材）\n1948 年生，愛知縣出身，曾任多部吉卜力電影的動畫製作人；2014 年宣布退出製作人職務，專注管理吉卜力工作室的事務。創辦時的身分為德間書店編輯。\n## 關係\n- [[吉卜力工作室]]：創辦成員之一，後來負責管理工作室事務。\n- [[宮崎駿]]：共同創辦吉卜力。\n- [[高畑勳]]：共同創辦吉卜力。", "raw": "---\ntype: 人物\naliases: []\nsource: 素材/維基_鈴木敏夫.md\nurl: https://zh.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E6%95%8F%E5%A4%AB\nretrieved: 2026-12-13\n---\n# 鈴木敏夫\n## 摘要（來自素材）\n1948 年生，愛知縣出身，曾任多部吉卜力電影的動畫製作人；2014 年宣布退出製作人職務，專注管理吉卜力工作室的事務。創辦時的身分為德間書店編輯。\n## 關係\n- [[吉卜力工作室]]：創辦成員之一，後來負責管理工作室事務。\n- [[宮崎駿]]：共同創辦吉卜力。\n- [[高畑勳]]：共同創辦吉卜力。"}, {"id": "高畑勳", "type": "人物", "aliases": ["高畑勲", "Takahata Isao"], "year": "", "source": "素材/維基_高畑勳.md", "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E7%95%91%E5%8B%B3", "path": "知識庫/人物/高畑勳.md", "body": "# 高畑勳\n## 摘要（來自素材）\n1935–2018，出生於三重縣伊勢市的動畫導演與製作人。早期作品有電視動畫《小天使》、《清秀佳人》，作品講求細膩寫實的日常生活描寫。\n## 關係\n- [[吉卜力工作室]]：與宮崎駿、鈴木敏夫等人共同創辦。\n- [[宮崎駿]]：兩人共同創辦吉卜力；高畑的手法啟發了宮崎駿。\n- [[鈴木敏夫]]：共同創辦吉卜力的夥伴。\n- [[螢火蟲之墓]]：執導此片。\n## 待查\n- 《平成狸合戰》、《輝耀姬物語》尚未建頁。", "raw": "---\ntype: 人物\naliases: [高畑勲, Takahata Isao]\nsource: 素材/維基_高畑勳.md\nurl: https://zh.wikipedia.org/wiki/%E9%AB%98%E7%95%91%E5%8B%B3\nretrieved: 2026-12-13\n---\n# 高畑勳\n## 摘要（來自素材）\n1935–2018，出生於三重縣伊勢市的動畫導演與製作人。早期作品有電視動畫《小天使》、《清秀佳人》，作品講求細膩寫實的日常生活描寫。\n## 關係\n- [[吉卜力工作室]]：與宮崎駿、鈴木敏夫等人共同創辦。\n- [[宮崎駿]]：兩人共同創辦吉卜力；高畑的手法啟發了宮崎駿。\n- [[鈴木敏夫]]：共同創辦吉卜力的夥伴。\n- [[螢火蟲之墓]]：執導此片。\n## 待查\n- 《平成狸合戰》、《輝耀姬物語》尚未建頁。"}, {"id": "神隱少女", "type": "作品", "aliases": ["千と千尋の神隠し", "千与千寻"], "year": "2001", "source": "素材/維基_千与千寻.md", "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%B8%8E%E5%8D%83%E5%AF%BB", "path": "知識庫/作品/神隱少女.md", "body": "# 神隱少女\n## 摘要（來自素材）\n2001 年 7 月 20 日上映。10 歲的千尋誤闖神靈世界，為了讓自己與父母返回人類世界而成長。日本票房曾達 308 億日圓，獲柏林影展金熊獎與奧斯卡最佳動畫片。\n## 關係\n- [[宮崎駿]]：導演兼編劇。\n- [[吉卜力工作室]]：製作公司；此片是吉卜力首部奪下奧斯卡的作品。", "raw": "---\ntype: 作品\nyear: 2001\naliases: [千と千尋の神隠し, 千与千寻]\nsource: 素材/維基_千与千寻.md\nurl: https://zh.wikipedia.org/wiki/%E5%8D%83%E4%B8%8E%E5%8D%83%E5%AF%BB\nretrieved: 2026-12-13\n---\n# 神隱少女\n## 摘要（來自素材）\n2001 年 7 月 20 日上映。10 歲的千尋誤闖神靈世界，為了讓自己與父母返回人類世界而成長。日本票房曾達 308 億日圓，獲柏林影展金熊獎與奧斯卡最佳動畫片。\n## 關係\n- [[宮崎駿]]：導演兼編劇。\n- [[吉卜力工作室]]：製作公司；此片是吉卜力首部奪下奧斯卡的作品。"}, {"id": "螢火蟲之墓", "type": "作品", "aliases": ["火垂るの墓", "萤火虫之墓"], "year": "1988", "source": "素材/維基_萤火虫之墓.md", "url": "https://zh.wikipedia.org/wiki/%E8%90%A4%E7%81%AB%E8%99%AB%E4%B9%8B%E5%A2%93", "path": "知識庫/作品/螢火蟲之墓.md", "body": "# 螢火蟲之墓\n## 摘要（來自素材）\n1988 年 4 月 16 日首映，改編自野坂昭如 1967 年同名半自傳小說，以二戰神戶為背景，講述戰爭孤兒兄妹清太與節子的故事。\n## 關係\n- [[高畑勳]]：導演。\n- [[吉卜力工作室]]：與德間書店共同製作。\n- [[龍貓]]：兩片同日上映。", "raw": "---\ntype: 作品\nyear: 1988\naliases: [火垂るの墓, 萤火虫之墓]\nsource: 素材/維基_萤火虫之墓.md\nurl: https://zh.wikipedia.org/wiki/%E8%90%A4%E7%81%AB%E8%99%AB%E4%B9%8B%E5%A2%93\nretrieved: 2026-12-13\n---\n# 螢火蟲之墓\n## 摘要（來自素材）\n1988 年 4 月 16 日首映，改編自野坂昭如 1967 年同名半自傳小說，以二戰神戶為背景，講述戰爭孤兒兄妹清太與節子的故事。\n## 關係\n- [[高畑勳]]：導演。\n- [[吉卜力工作室]]：與德間書店共同製作。\n- [[龍貓]]：兩片同日上映。"}, {"id": "龍貓", "type": "作品", "aliases": ["となりのトトロ", "龙猫"], "year": "1988", "source": "素材/維基_龙猫.md", "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E7%8C%AB", "path": "知識庫/作品/龍貓.md", "body": "# 龍貓\n## 摘要（來自素材）\n1988 年 4 月 16 日首映的奇幻動畫電影，以 1958 年的日本鄉村為背景，講述教授的兩個女兒與森林守護者「龍貓」互動。主題含泛靈論與環境保護。\n## 關係\n- [[宮崎駿]]：導演。\n- [[吉卜力工作室]]：製作，龍貓是工作室吉祥物。\n- [[螢火蟲之墓]]：兩片於 1988-04-16 同日上映。", "raw": "---\ntype: 作品\nyear: 1988\naliases: [となりのトトロ, 龙猫]\nsource: 素材/維基_龙猫.md\nurl: https://zh.wikipedia.org/wiki/%E9%BE%99%E7%8C%AB\nretrieved: 2026-12-13\n---\n# 龍貓\n## 摘要（來自素材）\n1988 年 4 月 16 日首映的奇幻動畫電影，以 1958 年的日本鄉村為背景，講述教授的兩個女兒與森林守護者「龍貓」互動。主題含泛靈論與環境保護。\n## 關係\n- [[宮崎駿]]：導演。\n- [[吉卜力工作室]]：製作，龍貓是工作室吉祥物。\n- [[螢火蟲之墓]]：兩片於 1988-04-16 同日上映。"}, {"id": "吉卜力工作室", "type": "組織", "aliases": ["スタジオジブリ", "Studio Ghibli"], "year": "", "source": "素材/維基_吉卜力工作室.md", "url": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%8D%9C%E5%8A%9B%E5%B7%A5%E4%BD%9C%E5%AE%A4", "path": "知識庫/組織/吉卜力工作室.md", "body": "# 吉卜力工作室\n## 摘要（來自素材）\n位於東京都小金井市的動畫工作室，1985 年 6 月成立，目的是讓宮崎駿與高畑勳方便製作動畫。起初隸屬德間書店集團，2005 年成為獨立公司；2001 年設立三鷹之森吉卜力美術館。\n## 關係\n- [[宮崎駿]]：創辦人之一。\n- [[高畑勳]]：創辦人之一。\n- [[鈴木敏夫]]：創辦人之一，德間書店編輯出身。\n- [[神隱少女]]：2001 年推出，為日本首部奪下奧斯卡最佳動畫片的動畫。\n- [[龍貓]]：製作此片，龍貓也是工作室吉祥物。\n- [[螢火蟲之墓]]：與德間書店共同製作此片。", "raw": "---\ntype: 組織\naliases: [スタジオジブリ, Studio Ghibli]\nsource: 素材/維基_吉卜力工作室.md\nurl: https://zh.wikipedia.org/wiki/%E5%90%89%E5%8D%9C%E5%8A%9B%E5%B7%A5%E4%BD%9C%E5%AE%A4\nretrieved: 2026-12-13\n---\n# 吉卜力工作室\n## 摘要（來自素材）\n位於東京都小金井市的動畫工作室，1985 年 6 月成立，目的是讓宮崎駿與高畑勳方便製作動畫。起初隸屬德間書店集團，2005 年成為獨立公司；2001 年設立三鷹之森吉卜力美術館。\n## 關係\n- [[宮崎駿]]：創辦人之一。\n- [[高畑勳]]：創辦人之一。\n- [[鈴木敏夫]]：創辦人之一，德間書店編輯出身。\n- [[神隱少女]]：2001 年推出，為日本首部奪下奧斯卡最佳動畫片的動畫。\n- [[龍貓]]：製作此片，龍貓也是工作室吉祥物。\n- [[螢火蟲之墓]]：與德間書店共同製作此片。"}], "edges": [{"a": "久石讓", "b": "宮崎駿", "evidence": [{"src": "久石讓", "dst": "宮崎駿", "text": "[[宮崎駿]]：為宮崎駿等導演的作品創作配樂。"}, {"src": "宮崎駿", "dst": "久石讓", "text": "[[久石讓]]：久石讓以創作宮崎駿等導演的電影配樂為主。"}]}, {"a": "吉卜力工作室", "b": "宮崎駿", "evidence": [{"src": "宮崎駿", "dst": "吉卜力工作室", "text": "[[吉卜力工作室]]：吉卜力的核心人物之一，現任董事。"}, {"src": "吉卜力工作室", "dst": "宮崎駿", "text": "[[宮崎駿]]：創辦人之一。"}]}, {"a": "宮崎駿", "b": "高畑勳", "evidence": [{"src": "宮崎駿", "dst": "高畑勳", "text": "[[高畑勳]]：與高畑勳一同創辦吉卜力；高畑的畫面與導演手法也啟發了他。"}, {"src": "高畑勳", "dst": "宮崎駿", "text": "[[宮崎駿]]：兩人共同創辦吉卜力；高畑的手法啟發了宮崎駿。"}]}, {"a": "宮崎駿", "b": "鈴木敏夫", "evidence": [{"src": "宮崎駿", "dst": "鈴木敏夫", "text": "[[鈴木敏夫]]：吉卜力創辦成員之一，同為共同創辦人。"}, {"src": "鈴木敏夫", "dst": "宮崎駿", "text": "[[宮崎駿]]：共同創辦吉卜力。"}]}, {"a": "宮崎駿", "b": "龍貓", "evidence": [{"src": "宮崎駿", "dst": "龍貓", "text": "[[龍貓]]：執導並擔任此片導演。"}, {"src": "龍貓", "dst": "宮崎駿", "text": "[[宮崎駿]]：導演。"}]}, {"a": "宮崎駿", "b": "神隱少女", "evidence": [{"src": "宮崎駿", "dst": "神隱少女", "text": "[[神隱少女]]：擔任導演與劇本。"}, {"src": "神隱少女", "dst": "宮崎駿", "text": "[[宮崎駿]]：導演兼編劇。"}]}, {"a": "吉卜力工作室", "b": "鈴木敏夫", "evidence": [{"src": "鈴木敏夫", "dst": "吉卜力工作室", "text": "[[吉卜力工作室]]：創辦成員之一，後來負責管理工作室事務。"}, {"src": "吉卜力工作室", "dst": "鈴木敏夫", "text": "[[鈴木敏夫]]：創辦人之一，德間書店編輯出身。"}]}, {"a": "鈴木敏夫", "b": "高畑勳", "evidence": [{"src": "鈴木敏夫", "dst": "高畑勳", "text": "[[高畑勳]]：共同創辦吉卜力。"}, {"src": "高畑勳", "dst": "鈴木敏夫", "text": "[[鈴木敏夫]]：共同創辦吉卜力的夥伴。"}]}, {"a": "吉卜力工作室", "b": "高畑勳", "evidence": [{"src": "高畑勳", "dst": "吉卜力工作室", "text": "[[吉卜力工作室]]：與宮崎駿、鈴木敏夫等人共同創辦。"}, {"src": "吉卜力工作室", "dst": "高畑勳", "text": "[[高畑勳]]：創辦人之一。"}]}, {"a": "螢火蟲之墓", "b": "高畑勳", "evidence": [{"src": "高畑勳", "dst": "螢火蟲之墓", "text": "[[螢火蟲之墓]]：執導此片。"}, {"src": "螢火蟲之墓", "dst": "高畑勳", "text": "[[高畑勳]]：導演。"}]}, {"a": "吉卜力工作室", "b": "神隱少女", "evidence": [{"src": "神隱少女", "dst": "吉卜力工作室", "text": "[[吉卜力工作室]]：製作公司；此片是吉卜力首部奪下奧斯卡的作品。"}, {"src": "吉卜力工作室", "dst": "神隱少女", "text": "[[神隱少女]]：2001 年推出，為日本首部奪下奧斯卡最佳動畫片的動畫。"}]}, {"a": "吉卜力工作室", "b": "螢火蟲之墓", "evidence": [{"src": "螢火蟲之墓", "dst": "吉卜力工作室", "text": "[[吉卜力工作室]]：與德間書店共同製作。"}, {"src": "吉卜力工作室", "dst": "螢火蟲之墓", "text": "[[螢火蟲之墓]]：與德間書店共同製作此片。"}]}, {"a": "螢火蟲之墓", "b": "龍貓", "evidence": [{"src": "螢火蟲之墓", "dst": "龍貓", "text": "[[龍貓]]：兩片同日上映。"}, {"src": "龍貓", "dst": "螢火蟲之墓", "text": "[[螢火蟲之墓]]：兩片於 1988-04-16 同日上映。"}]}, {"a": "吉卜力工作室", "b": "龍貓", "evidence": [{"src": "龍貓", "dst": "吉卜力工作室", "text": "[[吉卜力工作室]]：製作，龍貓是工作室吉祥物。"}, {"src": "吉卜力工作室", "dst": "龍貓", "text": "[[龍貓]]：製作此片，龍貓也是工作室吉祥物。"}]}]};
+const COL={人物:'#f2b96b',作品:'#6bc4a6',組織:'#8fb4f2'};
+const N=D.nodes,E=D.edges,byId=Object.fromEntries(N.map(n=>[n.id,n]));
+const adj={};N.forEach(n=>adj[n.id]=new Set());E.forEach(e=>{adj[e.a].add(e.b);adj[e.b].add(e.a)});
+document.getElementById('stat').textContent=`快照 ${D.date}｜${N.length} 節點・${E.length} 條邊`;
+// layout
+const W=900,H=620;N.forEach((n,i)=>{const a=i/N.length*6.283;n.x=W/2+Math.cos(a)*200;n.y=H/2+Math.sin(a)*200;n.vx=n.vy=0;n.r=9+adj[n.id].size*2.2});
+function sim(it,fixed){for(let k=0;k<it;k++){const al=1-k/it;
+ for(const a of N)for(const b of N){if(a===b)continue;let dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy)||1,f=(9000/(d*d))*al;a.vx+=dx/d*f;a.vy+=dy/d*f}
+ for(const e of E){const a=byId[e.a],b=byId[e.b];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-140)*.02;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
+ for(const n of N){n.vx+=(W/2-n.x)*.004;n.vy+=(H/2-n.y)*.004;if(n!==fixed){n.x+=n.vx;n.y+=n.vy}n.vx*=.6;n.vy*=.6}}}
+sim(400);
+const NS='http://www.w3.org/2000/svg',el=document.getElementById('el'),nl=document.getElementById('nl'),svg=document.getElementById('svg'),vp=document.getElementById('vp');
+function mk(t,at,p){const x=document.createElementNS(NS,t);for(const k in at)x.setAttribute(k,at[k]);p&&p.appendChild(x);return x}
+E.forEach(e=>{e.el=mk('line',{class:'edge'},el);e.el.onclick=ev=>{ev.stopPropagation();showEdge(e)}});
+N.forEach(n=>{n.g=mk('g',{class:'node'},nl);mk('circle',{r:n.r,fill:COL[n.type]},n.g);const t=mk('text',{x:n.r+4,y:4},n.g);t.textContent=n.id;
+ n.g.onclick=ev=>{ev.stopPropagation();pick(n.id)};
+ n.g.onmousedown=ev=>{ev.stopPropagation();drag=n;moved=false}});
+function draw(){E.forEach(e=>{const a=byId[e.a],b=byId[e.b];e.el.setAttribute('x1',a.x);e.el.setAttribute('y1',a.y);e.el.setAttribute('x2',b.x);e.el.setAttribute('y2',b.y)});
+ N.forEach(n=>n.g.setAttribute('transform',`translate(${n.x},${n.y})`))}
+draw();
+// zoom / pan / drag
+let vb=fit(),pan=null,drag=null,moved=false;
+function fit(){const r=document.getElementById('g').getBoundingClientRect(),xs=N.map(n=>n.x),ys=N.map(n=>n.y),m=90;
+ const x0=Math.min(...xs)-m,x1=Math.max(...xs)+m+60,y0=Math.min(...ys)-m,y1=Math.max(...ys)+m;let w=x1-x0,h=y1-y0;const ar=(r.width||800)/(r.height||600);
+ if(w/h<ar){const nw=h*ar;return{x:x0-(nw-w)/2,y:y0,w:nw,h}}const nh=w/ar;return{x:x0,y:y0-(nh-h)/2,w,h:nh}}
+window.onresize=()=>{vb=fit();setvb()};
+function setvb(){svg.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)}setvb();
+function pt(ev){const r=svg.getBoundingClientRect(),s=Math.max(vb.w/r.width,vb.h/r.height);return{x:vb.x+(ev.clientX-r.left)*s,y:vb.y+(ev.clientY-r.top)*s,s}}
+svg.onmousedown=ev=>{pan={x:ev.clientX,y:ev.clientY,vx:vb.x,vy:vb.y}};
+window.onmousemove=ev=>{if(drag){const p=pt(ev);drag.x=p.x;drag.y=p.y;moved=true;draw()}else if(pan){const r=svg.getBoundingClientRect(),s=Math.max(vb.w/r.width,vb.h/r.height);vb.x=pan.vx-(ev.clientX-pan.x)*s;vb.y=pan.vy-(ev.clientY-pan.y)*s;setvb()}};
+window.onmouseup=()=>{drag=null;pan=null};
+svg.onwheel=ev=>{ev.preventDefault();const p=pt(ev),f=ev.deltaY>0?1.12:.89;vb.x=p.x-(p.x-vb.x)*f;vb.y=p.y-(p.y-vb.y)*f;vb.w*=f;vb.h*=f;setvb()};
+svg.onclick=()=>{if(!moved)resetAll();moved=false};
+// highlight (no relayout)
+let cur=null;
+function focus(ids,edgeKeys){N.forEach(n=>n.g.classList.toggle('dim',!ids.has(n.id)));
+ E.forEach(e=>{const on=edgeKeys.has(e.a+'|'+e.b);e.el.classList.toggle('dim',!on);e.el.classList.toggle('hl',on)})}
+function resetAll(){cur=null;N.forEach(n=>n.g.classList.remove('dim','sel'));E.forEach(e=>e.el.classList.remove('dim','hl'));
+ document.getElementById('side').innerHTML='<h2>點選節點或連線</h2><div class="meta">節點＝一篇筆記；邊＝筆記中的 [[雙向連結]]。靜態快照，不會自動同步 Vault。</div>'}
+function pick(id){if(moved){moved=false;return}cur=id;const nb=adj[id],ids=new Set([id,...nb]),ek=new Set();
+ E.forEach(e=>{if(e.a===id||e.b===id)ek.add(e.a+'|'+e.b)});focus(ids,ek);
+ N.forEach(n=>n.g.classList.toggle('sel',n.id===id));showNote(id)}
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function showNote(id){const n=byId[id];
+ const body=esc(n.body).replace(/\[\[([^\]]+)\]\]/g,(m,t)=>byId[t]?`<a onclick="pick('${t}')">${t}</a>`:t);
+ side.innerHTML=`<h2>${n.id}</h2><div class="meta">${n.type}${n.year?'・'+n.year:''}${n.aliases.length?'・別名：'+n.aliases.join('、'):''}<br>MD：${n.path}<br>來源：<a href="${n.url}" target="_blank" rel="noopener">${esc(n.url)}</a></div><pre>${body}</pre><div class="meta">鄰居：${[...adj[id]].map(t=>`<a onclick="pick('${t}')">${t}</a>`).join('、')||'無'}</div>`}
+function showEdge(e){const ids=new Set([e.a,e.b]);focus(ids,new Set([e.a+'|'+e.b]));N.forEach(n=>n.g.classList.remove('sel'));
+ side.innerHTML=`<h2>${e.a} ↔ ${e.b}</h2><div class="meta">連線依據（來源筆記中的原文）</div>`+e.evidence.map(v=>`<div class="ev"><b>${v.src} → ${v.dst}</b><br>${esc(v.text)}</div>`).join('')}
+const side=document.getElementById('side');
+document.getElementById('reset').onclick=resetAll;
+document.getElementById('q').oninput=ev=>{const q=ev.target.value.trim().toLowerCase();if(!q){resetAll();return}
+ const hit=N.find(n=>(n.id+n.aliases.join('')).toLowerCase().includes(q));if(hit)pick(hit.id)};
+document.getElementById('exp').onclick=()=>{const t=N.map(n=>'<!-- '+n.path+' -->\n'+n.raw).join('\n\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/markdown'}));a.download='ghibli-notes.md';a.click()};
+// timeline: works by year
+const tl=document.getElementById('tl');tl.append('作品時間軸：');
+N.filter(n=>n.type==='作品'&&n.year).sort((a,b)=>a.year-b.year||a.id.localeCompare(b.id)).forEach(n=>{const b=document.createElement('button');b.textContent=n.year+' '+n.id;b.onclick=()=>pick(n.id);tl.append(b)});
+// 深連結：#pick=頁名 或 #edge=甲|乙（方便分享與截圖）
+(function(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('pick=')&&byId[h.slice(5)])pick(h.slice(5));
+ else if(h.startsWith('edge=')){const [a,b]=h.slice(5).split('|');const e=E.find(e=>(e.a===a&&e.b===b)||(e.a===b&&e.b===a));if(e)showEdge(e)}})();
+</script></body></html>
